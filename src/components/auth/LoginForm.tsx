@@ -60,6 +60,12 @@ export default function LoginForm() {
       >
         Log In
       </button>
+      <div className="mt-4 text-center text-sm text-gray-600">
+        Don't have an account?{' '}
+        <a href="/signup" className="text-blue-600 hover:underline">
+          Sign up
+        </a>
+      </div>
     </form>
   );
 }
